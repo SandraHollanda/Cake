@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holanda Cake - Cardápio Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Pop-up de Boas-vindas -->
+    <div id="welcome-popup" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close" onclick="closePopup()">&times;</button>
+            <div class="popup-image-container">
+                <img src="images/sandra.png" alt="Sandra Holanda" class="popup-image">
+            </div>
+            <h2 class="popup-title">Bem-vindo à Holanda Cake!</h2>
+            <p class="popup-name">Sandra Holanda</p>
+            <p class="popup-age">46 Anos</p>
+            <p class="popup-description">Confeiteira apaixonada por criar momentos doces e especiais para você! 🎂✨</p>
+            <button class="popup-button" onclick="closePopup()">Conhecer o Cardápio</button>
+        </div>
+    </div>
+
+    <!-- Efeito de neve -->
+    <div id="snow-container"></div>
+    
+
+
+    <!-- Botões flutuantes -->
+    <a href="https://wa.me/5581987197397?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Holanda%20Cake%20%F0%9F%8E%82" 
+       target="_blank" 
+       class="floating-button whatsapp-button"
+       aria-label="Fale conosco no WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+    </a>
+    <a href="https://www.instagram.com/holanda.cake/" 
+       target="_blank" 
+       class="floating-button instagram-button"
+       aria-label="Siga-nos no Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+    </a>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="Holanda Cake" class="logo">
+
+                </div>
+                <h1>Holanda Cake</h1>
+                <p class="hero-description">
+                    Bem-vindos ao Holanda Cake! Aqui você encontra diversas variedades de lanches, doces e salgados. 
+                    Temos o melhor bolo de noiva que você já experimentou! 🎂✨
+                </p>
+                <div class="badges">
+                    <div class="badge">
+                        <span class="badge-icon">🎄</span>
+                        <span class="badge-text">Especial de Natal</span>
+                    </div>
+                    <div class="badge">
+                        <span class="badge-icon">🎊</span>
+                        <span class="badge-text">Feliz Ano Novo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Nossos Trabalhos</h2>
+            <p class="gallery-subtitle">Confira alguns dos nossos bolos e doces já produzidos!</p>
+            <div class="gallery-carousel">
+                <div class="gallery-track">
+                    <div class="gallery-item">
+                        <img src="images/gallery/1.png" alt="Produto 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/2.png" alt="Produto 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/3.png" alt="Produto 3">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/4.png" alt="Produto 4">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/5.png" alt="Produto 5">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/6.png" alt="Produto 6">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/7.png" alt="Produto 7">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/8.png" alt="Produto 8">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/9.png" alt="Produto 9">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/10.png" alt="Produto 10">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/11.png" alt="Produto 11">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/12.png" alt="Produto 12">
+                    </div>
+                    <!-- Duplicar para loop infinito -->
+                    <div class="gallery-item">
+                        <img src="images/gallery/1.png" alt="Produto 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/2.png" alt="Produto 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/3.png" alt="Produto 3">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/4.png" alt="Produto 4">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/5.png" alt="Produto 5">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/6.png" alt="Produto 6">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/7.png" alt="Produto 7">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/8.png" alt="Produto 8">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/9.png" alt="Produto 9">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/10.png" alt="Produto 10">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/11.png" alt="Produto 11">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery/12.png" alt="Produto 12">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Cardápio de Hoje</h2>
+            <p class="products-disclaimer">* Imagens meramente ilustrativas</p>
+            <div class="products-grid">
+                <a href="produto-morango.html" class="product-card">
+                    <div class="product-image">
+                        <img src="images/morango-real.jpg" alt="MORANGO DO AMOR">
+
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">MORANGO DO AMOR</h3>
+                        <p class="product-price">R$ 10,00</p>
+                    </div>
+                </a>
+
+                <a href="produto-bolo-noiva.html" class="product-card">
+                    <div class="product-image">
+                        <img src="images/bolo-noiva-real.jpg" alt="Bolo de Noiva">
+
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Bolo de Noiva</h3>
+                        <p class="product-description">Slice</p>
+                        <p class="product-price">R$ 15,00</p>
+                    </div>
+                </a>
+
+                <a href="produto-red-velvet.html" class="product-card">
+                    <div class="product-image">
+                        <img src="images/redvelvet-real.jpg" alt="Bolo Red Velvet">
+
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Bolo Red Velvet</h3>
+                        <p class="product-price">R$ 15,00</p>
+                    </div>
+                </a>
+
+                <a href="produto-empadao.html" class="product-card">
+                    <div class="product-image">
+                        <img src="images/empadao-real.jpg" alt="Empadão de Frango com Requeijão">
+
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Empadão de Frango com Requeijão</h3>
+                        <p class="product-price">R$ 12,00</p>
+                    </div>
+                </a>
+
+                <a href="produto-empada.html" class="product-card">
+                    <div class="product-image">
+                        <img src="images/empada-real.jpg" alt="Empada só Frango ou Cream Cheese">
+
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Empada só Frango ou Cream Cheese</h3>
+                        <p class="product-price">R$ 7,00</p>
+                    </div>
+                </a>
+
+                <a href="produto-pudim.html" class="product-card">
+                    <div class="product-image">
+                        <img src="images/pudim-real.jpg" alt="Pudim Gourmet no Pote">
+
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pudim Gourmet no Pote</h3>
+                        <p class="product-price">R$ 8,00</p>
+                    </div>
+                </a>
+
+                <a href="produto-olho-sogra.html" class="product-card">
+                    <div class="product-image">
+                        <img src="images/olho-sogra-real.jpg" alt="Bolo de Olho de Sogra">
+
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Bolo de Olho de Sogra</h3>
+                        <p class="product-price">R$ 15,00</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Cakes Section -->
+    <section class="custom-cakes">
+        <div class="container">
+            <h2 class="section-title">Bolos Personalizados</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Tabela de Preços</h3>
+                    <div class="pricing-table">
+                        <div class="pricing-row">
+                            <span class="pricing-size">1,5 kg - 15 fatias</span>
+                            <span class="pricing-price">R$ 135,00</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="pricing-size">2 kg - 20 fatias</span>
+                            <span class="pricing-price">R$ 180,00</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="pricing-size">3 kg - 30 fatias</span>
+                            <span class="pricing-price">R$ 270,00</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="pricing-size">4 kg - 40 fatias</span>
+                            <span class="pricing-price">R$ 360,00</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span class="pricing-size">5 kg - 50 fatias</span>
+                            <span class="pricing-price">R$ 450,00</span>
+                        </div>
+                    </div>
+                    <div class="flavors">
+                        <h4 class="flavors-title">Sabores Disponíveis</h4>
+                        <ul class="flavors-list">
+                            <li>🍫 Brigadeiro</li>
+                            <li>🥜 Bem Casado</li>
+                            <li>🍫 Ninho</li>
+                            <li>🍫 Prestígio</li>
+                        </ul>
+                    </div>
+                    <p class="pricing-note"><strong>OBS:</strong> Topo de bolo é cobrado por fora</p>
+                    <p class="payment-info">💳 Aceitamos PIX, cartão de crédito. Forma de pagamento: 50% de entrada e o restante na entrega do bolo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Party Kits Section -->
+    <section class="party-kits">
+        <div class="container">
+            <h2 class="section-title">Kit Festas</h2>
+            <div class="kits-grid">
+                <div class="kit-card">
+                    <h3 class="kit-title">Kit 15 Pessoas</h3>
+                    <ul class="kit-items">
+                        <li>🎂 Bolo de 1,5 kg</li>
+                        <li>🧁 8 cupcakes</li>
+                        <li>🍬 25 doces</li>
+                    </ul>
+                    <p class="kit-price-label">por apenas</p>
+                    <p class="kit-price">R$ 247,00</p>
+                </div>
+                <div class="kit-card featured">
+                    <span class="kit-badge">⭐ Popular</span>
+                    <h3 class="kit-title">Kit 20 Pessoas</h3>
+                    <ul class="kit-items">
+                        <li>🎂 Bolo de 2 kg</li>
+                        <li>🧁 8 cupcakes</li>
+                        <li>🍬 30 doces</li>
+                    </ul>
+                    <p class="kit-price-label">por apenas</p>
+                    <p class="kit-price">R$ 298,00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Sobre Nós</h2>
+                <p class="about-text">
+                    A Holanda Cake é uma confeitaria artesanal especializada em bolos, doces e salgados de alta qualidade. 
+                    Nossos produtos são feitos com carinho e ingredientes selecionados, garantindo sabor e frescor em cada mordida. 
+                    Estamos prontos para tornar seus momentos especiais ainda mais doces!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location">
+        <div class="container">
+            <h2 class="section-title">Onde Estamos</h2>
+            <div class="location-grid">
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3 class="location-title">Ponto Comercial</h3>
+                    <p class="location-address">Comedoria Food Park Vila Natal</p>
+                </div>
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3 class="location-title">Ponto de Retirada</h3>
+                    <p class="location-address">Condomínio Vila das Mangueiras - Bloco 6</p>
+                </div>
+            </div>
+            
+            <!-- Mapa integrado do Google Maps -->
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.4738!2d-34.9999!3d-8.1097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOMKwMDYnMzUuMCJTIDM0wrA1OScxNi4wIlc!5e0!3m2!1spt-BR!2sbr!4v1234567890!5m2!1spt-BR!2sbr"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            
+            <div class="map-button-container">
+                <a href="https://www.google.com/maps/search/Comedoria+food+park+vila+natal/@-8.1097,-34.9999,17z?hl=pt-BR" 
+                   target="_blank" 
+                   class="map-button">
+                    <span class="map-icon">📍</span>
+                    Ver no Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3 class="contact-title">Telefone</h3>
+                    <a href="tel:+5581987197397" class="contact-link">(81) 8719-7397</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3 class="contact-title">Email</h3>
+                    <a href="mailto:sandraholandacake@gmail.com" class="contact-link">sandraholandacake@gmail.com</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">✨</div>
+                    <h3 class="contact-title">Horário</h3>
+                    <p class="contact-info">Consulte disponibilidade</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2025 Holanda Cake. Feito com amor e carinho 💖</p>
+            <p class="footer-subtext">Especial de Natal e Ano Novo 🎄✨🎊</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
